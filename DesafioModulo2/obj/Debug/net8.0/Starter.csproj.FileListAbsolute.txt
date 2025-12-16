@@ -1,0 +1,14 @@
+C:\Users\mluis\Documents\Cursos\DotNet\DesafioModulo2\bin\Debug\net8.0\Starter.exe
+C:\Users\mluis\Documents\Cursos\DotNet\DesafioModulo2\bin\Debug\net8.0\Starter.deps.json
+C:\Users\mluis\Documents\Cursos\DotNet\DesafioModulo2\bin\Debug\net8.0\Starter.runtimeconfig.json
+C:\Users\mluis\Documents\Cursos\DotNet\DesafioModulo2\bin\Debug\net8.0\Starter.dll
+C:\Users\mluis\Documents\Cursos\DotNet\DesafioModulo2\bin\Debug\net8.0\Starter.pdb
+C:\Users\mluis\Documents\Cursos\DotNet\DesafioModulo2\obj\Debug\net8.0\Starter.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mluis\Documents\Cursos\DotNet\DesafioModulo2\obj\Debug\net8.0\Starter.AssemblyInfoInputs.cache
+C:\Users\mluis\Documents\Cursos\DotNet\DesafioModulo2\obj\Debug\net8.0\Starter.AssemblyInfo.cs
+C:\Users\mluis\Documents\Cursos\DotNet\DesafioModulo2\obj\Debug\net8.0\Starter.csproj.CoreCompileInputs.cache
+C:\Users\mluis\Documents\Cursos\DotNet\DesafioModulo2\obj\Debug\net8.0\Starter.dll
+C:\Users\mluis\Documents\Cursos\DotNet\DesafioModulo2\obj\Debug\net8.0\refint\Starter.dll
+C:\Users\mluis\Documents\Cursos\DotNet\DesafioModulo2\obj\Debug\net8.0\Starter.pdb
+C:\Users\mluis\Documents\Cursos\DotNet\DesafioModulo2\obj\Debug\net8.0\Starter.genruntimeconfig.cache
+C:\Users\mluis\Documents\Cursos\DotNet\DesafioModulo2\obj\Debug\net8.0\ref\Starter.dll

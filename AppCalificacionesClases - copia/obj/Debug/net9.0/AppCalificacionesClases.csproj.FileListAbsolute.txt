@@ -1,0 +1,28 @@
+C:\Users\mluis\Documents\Cursos\DotNet\AppCalificacionesClases\bin\Debug\net9.0\AppCalificacionesClases.exe
+C:\Users\mluis\Documents\Cursos\DotNet\AppCalificacionesClases\bin\Debug\net9.0\AppCalificacionesClases.deps.json
+C:\Users\mluis\Documents\Cursos\DotNet\AppCalificacionesClases\bin\Debug\net9.0\AppCalificacionesClases.runtimeconfig.json
+C:\Users\mluis\Documents\Cursos\DotNet\AppCalificacionesClases\bin\Debug\net9.0\AppCalificacionesClases.dll
+C:\Users\mluis\Documents\Cursos\DotNet\AppCalificacionesClases\bin\Debug\net9.0\AppCalificacionesClases.pdb
+C:\Users\mluis\Documents\Cursos\DotNet\AppCalificacionesClases\obj\Debug\net9.0\AppCalificacionesClases.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mluis\Documents\Cursos\DotNet\AppCalificacionesClases\obj\Debug\net9.0\AppCalificacionesClases.AssemblyInfoInputs.cache
+C:\Users\mluis\Documents\Cursos\DotNet\AppCalificacionesClases\obj\Debug\net9.0\AppCalificacionesClases.AssemblyInfo.cs
+C:\Users\mluis\Documents\Cursos\DotNet\AppCalificacionesClases\obj\Debug\net9.0\AppCalificacionesClases.csproj.CoreCompileInputs.cache
+C:\Users\mluis\Documents\Cursos\DotNet\AppCalificacionesClases\obj\Debug\net9.0\AppCalificacionesClases.dll
+C:\Users\mluis\Documents\Cursos\DotNet\AppCalificacionesClases\obj\Debug\net9.0\refint\AppCalificacionesClases.dll
+C:\Users\mluis\Documents\Cursos\DotNet\AppCalificacionesClases\obj\Debug\net9.0\AppCalificacionesClases.pdb
+C:\Users\mluis\Documents\Cursos\DotNet\AppCalificacionesClases\obj\Debug\net9.0\AppCalificacionesClases.genruntimeconfig.cache
+C:\Users\mluis\Documents\Cursos\DotNet\AppCalificacionesClases\obj\Debug\net9.0\ref\AppCalificacionesClases.dll
+C:\Users\mluis\Documents\Cursos\DotNet\AppCalificacionesClases - copia\bin\Debug\net9.0\AppCalificacionesClases.exe
+C:\Users\mluis\Documents\Cursos\DotNet\AppCalificacionesClases - copia\bin\Debug\net9.0\AppCalificacionesClases.deps.json
+C:\Users\mluis\Documents\Cursos\DotNet\AppCalificacionesClases - copia\bin\Debug\net9.0\AppCalificacionesClases.runtimeconfig.json
+C:\Users\mluis\Documents\Cursos\DotNet\AppCalificacionesClases - copia\bin\Debug\net9.0\AppCalificacionesClases.dll
+C:\Users\mluis\Documents\Cursos\DotNet\AppCalificacionesClases - copia\bin\Debug\net9.0\AppCalificacionesClases.pdb
+C:\Users\mluis\Documents\Cursos\DotNet\AppCalificacionesClases - copia\obj\Debug\net9.0\AppCalificacionesClases.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mluis\Documents\Cursos\DotNet\AppCalificacionesClases - copia\obj\Debug\net9.0\AppCalificacionesClases.AssemblyInfoInputs.cache
+C:\Users\mluis\Documents\Cursos\DotNet\AppCalificacionesClases - copia\obj\Debug\net9.0\AppCalificacionesClases.AssemblyInfo.cs
+C:\Users\mluis\Documents\Cursos\DotNet\AppCalificacionesClases - copia\obj\Debug\net9.0\AppCalificacionesClases.csproj.CoreCompileInputs.cache
+C:\Users\mluis\Documents\Cursos\DotNet\AppCalificacionesClases - copia\obj\Debug\net9.0\AppCalificacionesClases.dll
+C:\Users\mluis\Documents\Cursos\DotNet\AppCalificacionesClases - copia\obj\Debug\net9.0\refint\AppCalificacionesClases.dll
+C:\Users\mluis\Documents\Cursos\DotNet\AppCalificacionesClases - copia\obj\Debug\net9.0\AppCalificacionesClases.pdb
+C:\Users\mluis\Documents\Cursos\DotNet\AppCalificacionesClases - copia\obj\Debug\net9.0\AppCalificacionesClases.genruntimeconfig.cache
+C:\Users\mluis\Documents\Cursos\DotNet\AppCalificacionesClases - copia\obj\Debug\net9.0\ref\AppCalificacionesClases.dll

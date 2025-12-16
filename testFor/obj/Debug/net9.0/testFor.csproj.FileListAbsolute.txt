@@ -1,0 +1,14 @@
+C:\Users\mluis\Documents\Cursos\DotNet\testFor\bin\Debug\net9.0\testFor.exe
+C:\Users\mluis\Documents\Cursos\DotNet\testFor\bin\Debug\net9.0\testFor.deps.json
+C:\Users\mluis\Documents\Cursos\DotNet\testFor\bin\Debug\net9.0\testFor.runtimeconfig.json
+C:\Users\mluis\Documents\Cursos\DotNet\testFor\bin\Debug\net9.0\testFor.dll
+C:\Users\mluis\Documents\Cursos\DotNet\testFor\bin\Debug\net9.0\testFor.pdb
+C:\Users\mluis\Documents\Cursos\DotNet\testFor\obj\Debug\net9.0\testFor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mluis\Documents\Cursos\DotNet\testFor\obj\Debug\net9.0\testFor.AssemblyInfoInputs.cache
+C:\Users\mluis\Documents\Cursos\DotNet\testFor\obj\Debug\net9.0\testFor.AssemblyInfo.cs
+C:\Users\mluis\Documents\Cursos\DotNet\testFor\obj\Debug\net9.0\testFor.csproj.CoreCompileInputs.cache
+C:\Users\mluis\Documents\Cursos\DotNet\testFor\obj\Debug\net9.0\testFor.dll
+C:\Users\mluis\Documents\Cursos\DotNet\testFor\obj\Debug\net9.0\refint\testFor.dll
+C:\Users\mluis\Documents\Cursos\DotNet\testFor\obj\Debug\net9.0\testFor.pdb
+C:\Users\mluis\Documents\Cursos\DotNet\testFor\obj\Debug\net9.0\testFor.genruntimeconfig.cache
+C:\Users\mluis\Documents\Cursos\DotNet\testFor\obj\Debug\net9.0\ref\testFor.dll

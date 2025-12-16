@@ -1,0 +1,14 @@
+C:\Users\mluis\Documents\Cursos\DotNet\TestComentarios\bin\Debug\net9.0\TestComentarios.exe
+C:\Users\mluis\Documents\Cursos\DotNet\TestComentarios\bin\Debug\net9.0\TestComentarios.deps.json
+C:\Users\mluis\Documents\Cursos\DotNet\TestComentarios\bin\Debug\net9.0\TestComentarios.runtimeconfig.json
+C:\Users\mluis\Documents\Cursos\DotNet\TestComentarios\bin\Debug\net9.0\TestComentarios.dll
+C:\Users\mluis\Documents\Cursos\DotNet\TestComentarios\bin\Debug\net9.0\TestComentarios.pdb
+C:\Users\mluis\Documents\Cursos\DotNet\TestComentarios\obj\Debug\net9.0\TestComentarios.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mluis\Documents\Cursos\DotNet\TestComentarios\obj\Debug\net9.0\TestComentarios.AssemblyInfoInputs.cache
+C:\Users\mluis\Documents\Cursos\DotNet\TestComentarios\obj\Debug\net9.0\TestComentarios.AssemblyInfo.cs
+C:\Users\mluis\Documents\Cursos\DotNet\TestComentarios\obj\Debug\net9.0\TestComentarios.csproj.CoreCompileInputs.cache
+C:\Users\mluis\Documents\Cursos\DotNet\TestComentarios\obj\Debug\net9.0\TestComentarios.dll
+C:\Users\mluis\Documents\Cursos\DotNet\TestComentarios\obj\Debug\net9.0\refint\TestComentarios.dll
+C:\Users\mluis\Documents\Cursos\DotNet\TestComentarios\obj\Debug\net9.0\TestComentarios.pdb
+C:\Users\mluis\Documents\Cursos\DotNet\TestComentarios\obj\Debug\net9.0\TestComentarios.genruntimeconfig.cache
+C:\Users\mluis\Documents\Cursos\DotNet\TestComentarios\obj\Debug\net9.0\ref\TestComentarios.dll

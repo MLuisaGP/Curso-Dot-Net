@@ -1,0 +1,14 @@
+C:\Users\mluis\Documents\Cursos\DotNet\TestMatrices\bin\Debug\net9.0\TestMatrices.exe
+C:\Users\mluis\Documents\Cursos\DotNet\TestMatrices\bin\Debug\net9.0\TestMatrices.deps.json
+C:\Users\mluis\Documents\Cursos\DotNet\TestMatrices\bin\Debug\net9.0\TestMatrices.runtimeconfig.json
+C:\Users\mluis\Documents\Cursos\DotNet\TestMatrices\bin\Debug\net9.0\TestMatrices.dll
+C:\Users\mluis\Documents\Cursos\DotNet\TestMatrices\bin\Debug\net9.0\TestMatrices.pdb
+C:\Users\mluis\Documents\Cursos\DotNet\TestMatrices\obj\Debug\net9.0\TestMatrices.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mluis\Documents\Cursos\DotNet\TestMatrices\obj\Debug\net9.0\TestMatrices.AssemblyInfoInputs.cache
+C:\Users\mluis\Documents\Cursos\DotNet\TestMatrices\obj\Debug\net9.0\TestMatrices.AssemblyInfo.cs
+C:\Users\mluis\Documents\Cursos\DotNet\TestMatrices\obj\Debug\net9.0\TestMatrices.csproj.CoreCompileInputs.cache
+C:\Users\mluis\Documents\Cursos\DotNet\TestMatrices\obj\Debug\net9.0\TestMatrices.dll
+C:\Users\mluis\Documents\Cursos\DotNet\TestMatrices\obj\Debug\net9.0\refint\TestMatrices.dll
+C:\Users\mluis\Documents\Cursos\DotNet\TestMatrices\obj\Debug\net9.0\TestMatrices.pdb
+C:\Users\mluis\Documents\Cursos\DotNet\TestMatrices\obj\Debug\net9.0\TestMatrices.genruntimeconfig.cache
+C:\Users\mluis\Documents\Cursos\DotNet\TestMatrices\obj\Debug\net9.0\ref\TestMatrices.dll

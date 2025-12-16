@@ -1,0 +1,14 @@
+C:\Users\mluis\Documents\Cursos\DotNet\TestProjectBooleanExpressions\bin\Debug\net9.0\TestProjectBooleanExpressions.exe
+C:\Users\mluis\Documents\Cursos\DotNet\TestProjectBooleanExpressions\bin\Debug\net9.0\TestProjectBooleanExpressions.deps.json
+C:\Users\mluis\Documents\Cursos\DotNet\TestProjectBooleanExpressions\bin\Debug\net9.0\TestProjectBooleanExpressions.runtimeconfig.json
+C:\Users\mluis\Documents\Cursos\DotNet\TestProjectBooleanExpressions\bin\Debug\net9.0\TestProjectBooleanExpressions.dll
+C:\Users\mluis\Documents\Cursos\DotNet\TestProjectBooleanExpressions\bin\Debug\net9.0\TestProjectBooleanExpressions.pdb
+C:\Users\mluis\Documents\Cursos\DotNet\TestProjectBooleanExpressions\obj\Debug\net9.0\TestProjectBooleanExpressions.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mluis\Documents\Cursos\DotNet\TestProjectBooleanExpressions\obj\Debug\net9.0\TestProjectBooleanExpressions.AssemblyInfoInputs.cache
+C:\Users\mluis\Documents\Cursos\DotNet\TestProjectBooleanExpressions\obj\Debug\net9.0\TestProjectBooleanExpressions.AssemblyInfo.cs
+C:\Users\mluis\Documents\Cursos\DotNet\TestProjectBooleanExpressions\obj\Debug\net9.0\TestProjectBooleanExpressions.csproj.CoreCompileInputs.cache
+C:\Users\mluis\Documents\Cursos\DotNet\TestProjectBooleanExpressions\obj\Debug\net9.0\TestProjectBooleanExpressions.dll
+C:\Users\mluis\Documents\Cursos\DotNet\TestProjectBooleanExpressions\obj\Debug\net9.0\refint\TestProjectBooleanExpressions.dll
+C:\Users\mluis\Documents\Cursos\DotNet\TestProjectBooleanExpressions\obj\Debug\net9.0\TestProjectBooleanExpressions.pdb
+C:\Users\mluis\Documents\Cursos\DotNet\TestProjectBooleanExpressions\obj\Debug\net9.0\TestProjectBooleanExpressions.genruntimeconfig.cache
+C:\Users\mluis\Documents\Cursos\DotNet\TestProjectBooleanExpressions\obj\Debug\net9.0\ref\TestProjectBooleanExpressions.dll

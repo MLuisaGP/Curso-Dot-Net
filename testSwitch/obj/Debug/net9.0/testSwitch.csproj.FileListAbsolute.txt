@@ -1,0 +1,14 @@
+C:\Users\mluis\Documents\Cursos\DotNet\testSwitch\obj\Debug\net9.0\testSwitch.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mluis\Documents\Cursos\DotNet\testSwitch\obj\Debug\net9.0\testSwitch.AssemblyInfoInputs.cache
+C:\Users\mluis\Documents\Cursos\DotNet\testSwitch\obj\Debug\net9.0\testSwitch.AssemblyInfo.cs
+C:\Users\mluis\Documents\Cursos\DotNet\testSwitch\obj\Debug\net9.0\testSwitch.csproj.CoreCompileInputs.cache
+C:\Users\mluis\Documents\Cursos\DotNet\testSwitch\bin\Debug\net9.0\testSwitch.exe
+C:\Users\mluis\Documents\Cursos\DotNet\testSwitch\bin\Debug\net9.0\testSwitch.deps.json
+C:\Users\mluis\Documents\Cursos\DotNet\testSwitch\bin\Debug\net9.0\testSwitch.runtimeconfig.json
+C:\Users\mluis\Documents\Cursos\DotNet\testSwitch\bin\Debug\net9.0\testSwitch.dll
+C:\Users\mluis\Documents\Cursos\DotNet\testSwitch\bin\Debug\net9.0\testSwitch.pdb
+C:\Users\mluis\Documents\Cursos\DotNet\testSwitch\obj\Debug\net9.0\testSwitch.dll
+C:\Users\mluis\Documents\Cursos\DotNet\testSwitch\obj\Debug\net9.0\refint\testSwitch.dll
+C:\Users\mluis\Documents\Cursos\DotNet\testSwitch\obj\Debug\net9.0\testSwitch.pdb
+C:\Users\mluis\Documents\Cursos\DotNet\testSwitch\obj\Debug\net9.0\testSwitch.genruntimeconfig.cache
+C:\Users\mluis\Documents\Cursos\DotNet\testSwitch\obj\Debug\net9.0\ref\testSwitch.dll

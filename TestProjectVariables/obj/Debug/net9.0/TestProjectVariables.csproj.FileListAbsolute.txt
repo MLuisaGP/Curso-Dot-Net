@@ -1,0 +1,14 @@
+C:\Users\mluis\Documents\Cursos\DotNet\TestProjectVariables\bin\Debug\net9.0\TestProjectVariables.exe
+C:\Users\mluis\Documents\Cursos\DotNet\TestProjectVariables\bin\Debug\net9.0\TestProjectVariables.deps.json
+C:\Users\mluis\Documents\Cursos\DotNet\TestProjectVariables\bin\Debug\net9.0\TestProjectVariables.runtimeconfig.json
+C:\Users\mluis\Documents\Cursos\DotNet\TestProjectVariables\bin\Debug\net9.0\TestProjectVariables.dll
+C:\Users\mluis\Documents\Cursos\DotNet\TestProjectVariables\bin\Debug\net9.0\TestProjectVariables.pdb
+C:\Users\mluis\Documents\Cursos\DotNet\TestProjectVariables\obj\Debug\net9.0\TestProjectVariables.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mluis\Documents\Cursos\DotNet\TestProjectVariables\obj\Debug\net9.0\TestProjectVariables.AssemblyInfoInputs.cache
+C:\Users\mluis\Documents\Cursos\DotNet\TestProjectVariables\obj\Debug\net9.0\TestProjectVariables.AssemblyInfo.cs
+C:\Users\mluis\Documents\Cursos\DotNet\TestProjectVariables\obj\Debug\net9.0\TestProjectVariables.csproj.CoreCompileInputs.cache
+C:\Users\mluis\Documents\Cursos\DotNet\TestProjectVariables\obj\Debug\net9.0\TestProjectVariables.dll
+C:\Users\mluis\Documents\Cursos\DotNet\TestProjectVariables\obj\Debug\net9.0\refint\TestProjectVariables.dll
+C:\Users\mluis\Documents\Cursos\DotNet\TestProjectVariables\obj\Debug\net9.0\TestProjectVariables.pdb
+C:\Users\mluis\Documents\Cursos\DotNet\TestProjectVariables\obj\Debug\net9.0\TestProjectVariables.genruntimeconfig.cache
+C:\Users\mluis\Documents\Cursos\DotNet\TestProjectVariables\obj\Debug\net9.0\ref\TestProjectVariables.dll

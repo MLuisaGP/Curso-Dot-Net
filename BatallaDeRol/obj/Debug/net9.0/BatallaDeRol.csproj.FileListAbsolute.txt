@@ -1,0 +1,14 @@
+C:\Users\mluis\Documents\Cursos\DotNet\BatallaDeRol\obj\Debug\net9.0\BatallaDeRol.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mluis\Documents\Cursos\DotNet\BatallaDeRol\obj\Debug\net9.0\BatallaDeRol.AssemblyInfoInputs.cache
+C:\Users\mluis\Documents\Cursos\DotNet\BatallaDeRol\obj\Debug\net9.0\BatallaDeRol.AssemblyInfo.cs
+C:\Users\mluis\Documents\Cursos\DotNet\BatallaDeRol\obj\Debug\net9.0\BatallaDeRol.csproj.CoreCompileInputs.cache
+C:\Users\mluis\Documents\Cursos\DotNet\BatallaDeRol\bin\Debug\net9.0\BatallaDeRol.exe
+C:\Users\mluis\Documents\Cursos\DotNet\BatallaDeRol\bin\Debug\net9.0\BatallaDeRol.deps.json
+C:\Users\mluis\Documents\Cursos\DotNet\BatallaDeRol\bin\Debug\net9.0\BatallaDeRol.runtimeconfig.json
+C:\Users\mluis\Documents\Cursos\DotNet\BatallaDeRol\bin\Debug\net9.0\BatallaDeRol.dll
+C:\Users\mluis\Documents\Cursos\DotNet\BatallaDeRol\bin\Debug\net9.0\BatallaDeRol.pdb
+C:\Users\mluis\Documents\Cursos\DotNet\BatallaDeRol\obj\Debug\net9.0\BatallaDeRol.dll
+C:\Users\mluis\Documents\Cursos\DotNet\BatallaDeRol\obj\Debug\net9.0\refint\BatallaDeRol.dll
+C:\Users\mluis\Documents\Cursos\DotNet\BatallaDeRol\obj\Debug\net9.0\BatallaDeRol.pdb
+C:\Users\mluis\Documents\Cursos\DotNet\BatallaDeRol\obj\Debug\net9.0\BatallaDeRol.genruntimeconfig.cache
+C:\Users\mluis\Documents\Cursos\DotNet\BatallaDeRol\obj\Debug\net9.0\ref\BatallaDeRol.dll
